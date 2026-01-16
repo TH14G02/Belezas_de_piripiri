@@ -1,0 +1,4 @@
+.venv/
+belezas-de-piripiri-firebase-adminsdk-*.json
+requirements.txt
+__pycache__/
