@@ -1,4 +1,4 @@
-CATEGORIAS = {
+{
     "pizzaria": [
         {
             "id": 1,
@@ -9,7 +9,7 @@ CATEGORIAS = {
             "telefone": "(86) 99987-3307",
             "opcoes_servico": "Brinquedos para crianças. · Entrega em domicílio · Aceita cartões de crédito",
             "avaliacoes": "4,7 estrelas ",
-            "imagem": "https://img.restaurantguru.com/r8ff-Pizzaria-Mais-Sabor-1-e-2-design.jpg",
+            "imagem": "https://img.restaurantguru.com/r8ff-Pizzaria-Mais-Sabor-1-e-2-design.jpg"
         },
         {
             "id": 2,
@@ -20,7 +20,7 @@ CATEGORIAS = {
             "telefone": " (86) 99470-3603",
             "opcoes_servico": "Mesas externas · Música ao vivo",
             "avaliacoes": "4,1 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxsUshpuYk7Ps7rICwS7gwxCxpfDUTL0TSzlg--HbPXzabrrpWslDhvXF1oKeRyb7f1wyXmuChs_n2UcHjHa1l86A4G-0e0mxjTq1m5qg0ABxEnnRnC2qJ1GoZHXvB1A0ZHb8kbKg=w408-h544-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxsUshpuYk7Ps7rICwS7gwxCxpfDUTL0TSzlg--HbPXzabrrpWslDhvXF1oKeRyb7f1wyXmuChs_n2UcHjHa1l86A4G-0e0mxjTq1m5qg0ABxEnnRnC2qJ1GoZHXvB1A0ZHb8kbKg=w408-h544-k-no"
         },
         {
             "id": 3,
@@ -31,7 +31,7 @@ CATEGORIAS = {
             "telefone": " (86) 99483-0328",
             "opcoes_servico": "Mesas externas, espaço privativo para eventos, bom para assistir a esportes.",
             "avaliacoes": " 4,3 estrelas ",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPmZ-7HIlKqlljBb73iKhyfc8TpPijCRAyYA&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPmZ-7HIlKqlljBb73iKhyfc8TpPijCRAyYA&s"
         },
         {
             "id": 4,
@@ -42,7 +42,7 @@ CATEGORIAS = {
             "telefone": " (86) 99925-3219",
             "opcoes_servico": " Mesas externas",
             "avaliacoes": "  4,4 estrelas",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAY3UIekiTr2GzHi-kNk7mErff-VWnk25yJQ&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAY3UIekiTr2GzHi-kNk7mErff-VWnk25yJQ&s"
         },
         {
             "id": 5,
@@ -53,7 +53,7 @@ CATEGORIAS = {
             "telefone": " (86) 99919-2724",
             "opcoes_servico": " Mesas externas · Opções vegetarianas",
             "avaliacoes": "  4,4 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipN1FX3DV2X5VUTx7AB3DgHmOS6QBwpxH-ue7JnO=w426-h240-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipN1FX3DV2X5VUTx7AB3DgHmOS6QBwpxH-ue7JnO=w426-h240-k-no"
         },
         {
             "id": 6,
@@ -64,7 +64,7 @@ CATEGORIAS = {
             "telefone": " (86) 99970-1303",
             "opcoes_servico": " Mesas externas · Opções vegetarianas",
             "avaliacoes": " 4,9 estrelas",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxwZDJNhuqsGM_sJJduE1PSpuZJjGoDrWF6A&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxwZDJNhuqsGM_sJJduE1PSpuZJjGoDrWF6A&s"
         },
         {
             "id": 7,
@@ -75,7 +75,7 @@ CATEGORIAS = {
             "telefone": " (86) 99992-6925",
             "opcoes_servico": " Mesas na cobertura · Espaço privativo para eventos · Opções veganas",
             "avaliacoes": " 4,8 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipNS3ViYxulPyHaRQrKxWIkTVWzg3s_Adlk5ilFa=w408-h544-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipNS3ViYxulPyHaRQrKxWIkTVWzg3s_Adlk5ilFa=w408-h544-k-no"
         },
         {
             "id": 8,
@@ -86,8 +86,8 @@ CATEGORIAS = {
             "telefone": "(86) 99814-5400",
             "opcoes_servico": " Entrega em domicílio · Aceita cartões de crédito",
             "avaliacoes": " 4,3 estrelas",
-            "imagem": "https://img.restaurantguru.com/rf9b-Pizzaria-e-Churrascaria-Matriz-advertisement.jpg",
-        },
+            "imagem": "https://img.restaurantguru.com/rf9b-Pizzaria-e-Churrascaria-Matriz-advertisement.jpg"
+        }
     ],
     "hamburgueria": [
         {
@@ -99,7 +99,7 @@ CATEGORIAS = {
             "telefone": "(86) 99976-8156",
             "opcoes_servico": "Bom para assistir a esportes · Wi-Fi",
             "avaliacoes": " 4,6 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwgXeK-YCCO5487fycpg7a4kjs1dqe6P9_HIftAK_3Syqytb6Ue3UnfB-VTxiDPdJ03ML_hljp0WpzxN_SwfIz1SHPqCec0wQs7tmWuArkWzGzVT2xU8NYnhCkfOY8o89Z2esXCBA=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwgXeK-YCCO5487fycpg7a4kjs1dqe6P9_HIftAK_3Syqytb6Ue3UnfB-VTxiDPdJ03ML_hljp0WpzxN_SwfIz1SHPqCec0wQs7tmWuArkWzGzVT2xU8NYnhCkfOY8o89Z2esXCBA=w408-h306-k-no"
         },
         {
             "id": 10,
@@ -110,7 +110,7 @@ CATEGORIAS = {
             "telefone": "-------",
             "opcoes_servico": "Entrega em domicílio ",
             "avaliacoes": " 4,0 estrelas",
-            "imagem": "https://piripirireporter.com/img_post/33274-813114051.jpg",
+            "imagem": "https://piripirireporter.com/img_post/33274-813114051.jpg"
         },
         {
             "id": 11,
@@ -121,7 +121,7 @@ CATEGORIAS = {
             "telefone": "(86) 99976-4007",
             "opcoes_servico": " Mesas externas",
             "avaliacoes": " 4,8 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzwxeZbvnSOn9V_X9IVA67r0pclOUvSRHbhv7gCf9eV4CUgXSjtfkd2ua6-HN3RI95oLbp5qVkDO7sgWBZnpOxOX6ihssl1KiD--HKXR-wZMp0xi0DogqRQybkvgihuN2ikeC9S=w408-h552-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzwxeZbvnSOn9V_X9IVA67r0pclOUvSRHbhv7gCf9eV4CUgXSjtfkd2ua6-HN3RI95oLbp5qVkDO7sgWBZnpOxOX6ihssl1KiD--HKXR-wZMp0xi0DogqRQybkvgihuN2ikeC9S=w408-h552-k-no"
         },
         {
             "id": 12,
@@ -132,7 +132,7 @@ CATEGORIAS = {
             "telefone": "(86) 99492-5215",
             "opcoes_servico": " Entrega em domicílio",
             "avaliacoes": " 4,8 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxglQSHIfeKYaoDuiNwY_IX0SbtBi82veHlHY4Yocpy5eo1sQchssiBGeFw_HFfz4DHwq7Ul05GE3p69HQfQWnRI6q27Bpc_GxzpbDw87YUTqtTd4VDHMODwKmVbblpsUWtBVxA=w408-h398-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxglQSHIfeKYaoDuiNwY_IX0SbtBi82veHlHY4Yocpy5eo1sQchssiBGeFw_HFfz4DHwq7Ul05GE3p69HQfQWnRI6q27Bpc_GxzpbDw87YUTqtTd4VDHMODwKmVbblpsUWtBVxA=w408-h398-k-no"
         },
         {
             "id": 13,
@@ -143,7 +143,7 @@ CATEGORIAS = {
             "telefone": "(86) 99529-5992",
             "opcoes_servico": " Entrega em domicílio",
             "avaliacoes": " 4,3 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyBiq6DVVbJYfTqtLHv2IvmlQhWO-uxo9ulDuwWFdrCHzCD2PonRAEBecl2--JsT9K-jB91Ro36cjQ53VYAp_Lw_nQKF1zI9umhtVYElsjBjrKOC98_1FQ0oMw26eZHuzj7n4YcGLjXWTg-=w408-h716-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyBiq6DVVbJYfTqtLHv2IvmlQhWO-uxo9ulDuwWFdrCHzCD2PonRAEBecl2--JsT9K-jB91Ro36cjQ53VYAp_Lw_nQKF1zI9umhtVYElsjBjrKOC98_1FQ0oMw26eZHuzj7n4YcGLjXWTg-=w408-h716-k-no"
         },
         {
             "id": 14,
@@ -154,7 +154,7 @@ CATEGORIAS = {
             "telefone": " (86) 99937-8228",
             "opcoes_servico": " Entrega em domicílio",
             "avaliacoes": "4,0 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipPzfdW4j8swNfmxHfiS6G5ws7rJgEw5qr_WrLrd=w408-h272-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipPzfdW4j8swNfmxHfiS6G5ws7rJgEw5qr_WrLrd=w408-h272-k-no"
         },
         {
             "id": 15,
@@ -165,7 +165,7 @@ CATEGORIAS = {
             "telefone": " (86) 99844-9797",
             "opcoes_servico": "  Tem mesas externas",
             "avaliacoes": "4,5 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz5o_1P0zd7aFyEVC8HdJDh8QE1gdtuj_V8g_6SnlWo1vN4fm2Rz6DOrdvRPMUuc8MH1pt0cLR3M3eypROY7vnPL5LYE_VMYa3e29YEx2EkIr6qhAMGgXuZgqR2rqfl1yImdbM=w408-h544-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz5o_1P0zd7aFyEVC8HdJDh8QE1gdtuj_V8g_6SnlWo1vN4fm2Rz6DOrdvRPMUuc8MH1pt0cLR3M3eypROY7vnPL5LYE_VMYa3e29YEx2EkIr6qhAMGgXuZgqR2rqfl1yImdbM=w408-h544-k-no"
         },
         {
             "id": 16,
@@ -176,8 +176,8 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": " Ambiente ao ar livre",
             "avaliacoes": "5,0 estrelas ",
-            "imagem": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=K-yaa4ILRz3yfGBQIAY67A&cb_client=search.gws-prod.gps&w=408&h=240&yaw=259.78955&pitch=0&thumbfov=100",
-        },
+            "imagem": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=K-yaa4ILRz3yfGBQIAY67A&cb_client=search.gws-prod.gps&w=408&h=240&yaw=259.78955&pitch=0&thumbfov=100"
+        }
     ],
     "restaurantes": [
         {
@@ -189,7 +189,7 @@ CATEGORIAS = {
             "telefone": "(86) 99833-5084",
             "opcoes_servico": " Pratos para happy hour · Ótimos coquetéis · Bom para assistir a esportes",
             "avaliacoes": " 4,6 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipO3PXWyFRgSw5T33vGF7hzZJXgz3Do2bJknyVRT=w408-h346-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipO3PXWyFRgSw5T33vGF7hzZJXgz3Do2bJknyVRT=w408-h346-k-no"
         },
         {
             "id": 18,
@@ -200,7 +200,7 @@ CATEGORIAS = {
             "telefone": " (86) 99960-2667",
             "opcoes_servico": " Mesas externas · Ótimos coquetéis · Comida no bar",
             "avaliacoes": "4,6 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxVnBteLRHf36Oibg-OhhI5c2HtKwB7YksDgRvubybvXcBCBmHbTVYI84fzfpK09qTzjCFHjO9zCkW8JnszGfPX-6rSzgpIr9w8iESUqDfauScCkxfUrc5Va2gL6HgOHMRW8ESd=w426-h240-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxVnBteLRHf36Oibg-OhhI5c2HtKwB7YksDgRvubybvXcBCBmHbTVYI84fzfpK09qTzjCFHjO9zCkW8JnszGfPX-6rSzgpIr9w8iESUqDfauScCkxfUrc5Va2gL6HgOHMRW8ESd=w426-h240-k-no"
         },
         {
             "id": 19,
@@ -211,7 +211,7 @@ CATEGORIAS = {
             "telefone": "  (86) 99957-7725",
             "opcoes_servico": "Buffet à vontade · Mesas externas · Bom para assistir a esportes",
             "avaliacoes": " 4,4 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipMfqUUOg5MTiNyWGuKaYg2LNmElmHTW_Rwg4A6G=w428-h240-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipMfqUUOg5MTiNyWGuKaYg2LNmElmHTW_Rwg4A6G=w428-h240-k-no"
         },
         {
             "id": 20,
@@ -222,7 +222,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Tem mesas externas",
             "avaliacoes": "4,2 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxwUBlF3kIA8KdBS8FQ1lDewu3I1nxSCUtUVeVyWB9lKkfmRGmcjVldnkwRmFL7EwChAAsewmr6y34fsA5_ofwUP4N13tpQ_qkIRcElz4mAXBO8k28nuIXyvrTdhvnuEXl9vdSC=w426-h240-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxwUBlF3kIA8KdBS8FQ1lDewu3I1nxSCUtUVeVyWB9lKkfmRGmcjVldnkwRmFL7EwChAAsewmr6y34fsA5_ofwUP4N13tpQ_qkIRcElz4mAXBO8k28nuIXyvrTdhvnuEXl9vdSC=w426-h240-k-no"
         },
         {
             "id": 21,
@@ -233,7 +233,7 @@ CATEGORIAS = {
             "telefone": "(86) 99823-7137",
             "opcoes_servico": "Pratos para happy hour · Ótimos coquetéis · Opções vegetarianas",
             "avaliacoes": "4,5 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwHDovU_xRY0kWxrrlTG688CskaowAgbXR51_uyx5ZLs5c-FTJRvXcT1Cq_VRTTMT2h1iXJa25H5601Dng-kqlpa2U6_aLJDKzMIf705RBRatQkuDQNBqdCiMtG0E2nT5LZzDoD=w408-h544-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwHDovU_xRY0kWxrrlTG688CskaowAgbXR51_uyx5ZLs5c-FTJRvXcT1Cq_VRTTMT2h1iXJa25H5601Dng-kqlpa2U6_aLJDKzMIf705RBRatQkuDQNBqdCiMtG0E2nT5LZzDoD=w408-h544-k-no"
         },
         {
             "id": 22,
@@ -244,7 +244,7 @@ CATEGORIAS = {
             "telefone": "--------",
             "opcoes_servico": "--------",
             "avaliacoes": "4,5 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx04T1vdyggu6yrg5BIEvTRySu2wMm6fHIIaj7DDi9iK8p44BUGAUjGK1xByACHhlwyEtVmEtraozbfe603FGofjS7mkDcj6oqfhHfufGesbhnIzM6VQhjJCLAB2SDXJpeKOhgh=w408-h544-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSx04T1vdyggu6yrg5BIEvTRySu2wMm6fHIIaj7DDi9iK8p44BUGAUjGK1xByACHhlwyEtVmEtraozbfe603FGofjS7mkDcj6oqfhHfufGesbhnIzM6VQhjJCLAB2SDXJpeKOhgh=w408-h544-k-no"
         },
         {
             "id": 23,
@@ -255,8 +255,8 @@ CATEGORIAS = {
             "telefone": "(86) 99913-2354",
             "opcoes_servico": "Tem mesas externas",
             "avaliacoes": "4,4 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxWOwO7zTDtCVq_CS2DIH2sLzDgUB4oBT4mQUAuQVZSNMmfQFjBt4x9kKdtZUOPfuEMXP5w8N5LvMzIIrksvrXG6Cz6-58JH-38-KZP-Buu4XztGxo14N4kwgrl3cnOUkXArFT0mF8tI28p=w408-h544-k-no",
-        },
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxWOwO7zTDtCVq_CS2DIH2sLzDgUB4oBT4mQUAuQVZSNMmfQFjBt4x9kKdtZUOPfuEMXP5w8N5LvMzIIrksvrXG6Cz6-58JH-38-KZP-Buu4XztGxo14N4kwgrl3cnOUkXArFT0mF8tI28p=w408-h544-k-no"
+        }
     ],
     "sushi": [
         {
@@ -268,7 +268,7 @@ CATEGORIAS = {
             "telefone": "(86) 99503-5850",
             "opcoes_servico": " mesas externas e opções vegetarianas ",
             "avaliacoes": "4,3 estrelas",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTop4X5MbgOQ_-GYhace0qYR-iZ8U3-fgXdw&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTop4X5MbgOQ_-GYhace0qYR-iZ8U3-fgXdw&s"
         },
         {
             "id": 26,
@@ -279,8 +279,8 @@ CATEGORIAS = {
             "telefone": "(88) 99263-5329",
             "opcoes_servico": "Entrada com acessibilidade para pesssoas cadeirantes.",
             "avaliacoes": "4,2 estrelas ",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2S1NAOHLqXap-qiD-rzcnyJnuD7Jvqdh3Fw&s",
-        },
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2S1NAOHLqXap-qiD-rzcnyJnuD7Jvqdh3Fw&s"
+        }
     ],
     "sorveteria": [
         {
@@ -292,7 +292,7 @@ CATEGORIAS = {
             "telefone": "(86) 999315111",
             "opcoes_servico": "Mesas externas.",
             "avaliacoes": "4,5 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwSIwzKkRyZTe3NdEDi9qMwf4M04ggNg-Vk604VqNbWDG1rJokyLClM2R9LKcAn-Cq6JLAHVYhRpsxUDt4caZKKxd9WuB9Vt3EWUwPbKKQVJiSDBfFxNu95N3x1u-5vWq-vd4nV=s680-w680-h510-rw",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwSIwzKkRyZTe3NdEDi9qMwf4M04ggNg-Vk604VqNbWDG1rJokyLClM2R9LKcAn-Cq6JLAHVYhRpsxUDt4caZKKxd9WuB9Vt3EWUwPbKKQVJiSDBfFxNu95N3x1u-5vWq-vd4nV=s680-w680-h510-rw"
         },
         {
             "id": 34,
@@ -303,7 +303,7 @@ CATEGORIAS = {
             "telefone": "(86) 99850-9871",
             "opcoes_servico": "Espaço reservados para as crianças.",
             "avaliacoes": "4,3 estrelas ",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ78Kc2dQFn8E-kkYcev0IOOqMOe9zxIFJUQ&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ78Kc2dQFn8E-kkYcev0IOOqMOe9zxIFJUQ&s"
         },
         {
             "id": 35,
@@ -314,7 +314,7 @@ CATEGORIAS = {
             "telefone": "(86) 99597-9000",
             "opcoes_servico": "Variedade enorme de adicionais",
             "avaliacoes": "4,6 estrelas",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUkGICf2c1YqlyGR69Ah2fYhTIptm9abzuoA&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUkGICf2c1YqlyGR69Ah2fYhTIptm9abzuoA&s"
         },
         {
             "id": 36,
@@ -325,7 +325,7 @@ CATEGORIAS = {
             "telefone": "(86) 98855-8090",
             "opcoes_servico": "Espaço climatizado ",
             "avaliacoes": " 4,5 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSweq-J7d-I5KTxIeVBqaEQyBcXYDPY2jQhuwwgVcti3_n-P5loJKuActs6dtIa-r0oQ2ruKl1gt0RAopToy_QN-pKwH0irONqWe3bXsmkpTNunKkPG7BWEqhTUVV1Wel4yYbCoaVw=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSweq-J7d-I5KTxIeVBqaEQyBcXYDPY2jQhuwwgVcti3_n-P5loJKuActs6dtIa-r0oQ2ruKl1gt0RAopToy_QN-pKwH0irONqWe3bXsmkpTNunKkPG7BWEqhTUVV1Wel4yYbCoaVw=w408-h306-k-no"
         },
         {
             "id": 37,
@@ -336,7 +336,7 @@ CATEGORIAS = {
             "telefone": " (86) 99434-1762",
             "opcoes_servico": "Grande variedade de sabores naturais ",
             "avaliacoes": "5,0 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipNMR5YOky7uOvv8ti9VzguSK5RzTWNXnt3ew_UN=w408-h544-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipNMR5YOky7uOvv8ti9VzguSK5RzTWNXnt3ew_UN=w408-h544-k-no"
         },
         {
             "id": 38,
@@ -347,7 +347,7 @@ CATEGORIAS = {
             "telefone": "(86) 99520-6075",
             "opcoes_servico": "Bem localizado no centro da cidade ",
             "avaliacoes": "5,0 estrelas ",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRETZSJC0uTX-bg-WOSrYpPrNF9bzhxyuwyJQ&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRETZSJC0uTX-bg-WOSrYpPrNF9bzhxyuwyJQ&s"
         },
         {
             "id": 39,
@@ -358,7 +358,7 @@ CATEGORIAS = {
             "telefone": "(86) 99987-0881",
             "opcoes_servico": "Mesas externas.",
             "avaliacoes": " 4,9 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipM4US4HX1obW8nGT7y_fclJrnstVpkVn18KxO4X=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipM4US4HX1obW8nGT7y_fclJrnstVpkVn18KxO4X=w408-h306-k-no"
         },
         {
             "id": 40,
@@ -369,8 +369,8 @@ CATEGORIAS = {
             "telefone": " (86) 99985-8698",
             "opcoes_servico": "Mesas externas.",
             "avaliacoes": "4,7 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipPR1o__wbY7YyrdWUG_Kd_v_6oATMBUbS4IGHM1=w408-h544-k-no",
-        },
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipPR1o__wbY7YyrdWUG_Kd_v_6oATMBUbS4IGHM1=w408-h544-k-no"
+        }
     ],
     "pracas": [
         {
@@ -382,7 +382,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Brinquedos para crianças. Opções de alimentação nas proximidades. ",
             "avaliacoes": "4,5 estrelas ",
-            "imagem": "https://piripirireporter.com/img_post/27212-125664808.jpg",
+            "imagem": "https://piripirireporter.com/img_post/27212-125664808.jpg"
         },
         {
             "id": 42,
@@ -393,7 +393,7 @@ CATEGORIAS = {
             "telefone": "--------",
             "opcoes_servico": "Restaurantes nas proximidades. Brinquedos para crianças.",
             "avaliacoes": " 4,1 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzodEr0ZV28yVKygtFZ1JQQwH_Wzvt0tpPs9xNY0p12MxD4GSkELz9HVMQ8ohXNBhi_Uy7c0cJIegzO5bi17KSXN-_iUWKgtvys0oOzJy-QrainSYZb-iB2LbLqytepgGkJyifJ=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzodEr0ZV28yVKygtFZ1JQQwH_Wzvt0tpPs9xNY0p12MxD4GSkELz9HVMQ8ohXNBhi_Uy7c0cJIegzO5bi17KSXN-_iUWKgtvys0oOzJy-QrainSYZb-iB2LbLqytepgGkJyifJ=w408-h306-k-no"
         },
         {
             "id": 43,
@@ -404,7 +404,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Amplo espaço.",
             "avaliacoes": "4,2 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyk5wVbwhjtb2jH2cgUp3o85pLeQYGQqm-m2f2AW_IIOpGjblDSCzXBViAY70RrHxC3XC23NlS1lWkme7rnCPD10nGbZ_-t862P5tLHnhbOwSQRMpYwNZiSK8Nv5Wacq8CpO3Qg=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyk5wVbwhjtb2jH2cgUp3o85pLeQYGQqm-m2f2AW_IIOpGjblDSCzXBViAY70RrHxC3XC23NlS1lWkme7rnCPD10nGbZ_-t862P5tLHnhbOwSQRMpYwNZiSK8Nv5Wacq8CpO3Qg=w408-h306-k-no"
         },
         {
             "id": 44,
@@ -415,7 +415,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Parquinho para crianças. Trailer de lanches nas proximidades.",
             "avaliacoes": "4,3 estrelas",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oakZni1eBjFySk4HBpV4mDD6cjWw024HTQ&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4oakZni1eBjFySk4HBpV4mDD6cjWw024HTQ&s"
         },
         {
             "id": 45,
@@ -426,7 +426,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Possui local para pegar água.",
             "avaliacoes": "4,0 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy3TyhU6TdeVL2qZmdEtMcTh2R2Gr1AWvU6Kg_-OknzRDl29Hv4zTCg0CQqDHimibkTDh2tOhEvalB1d1YNjEbOUQOKtPImi5VwQi52KY_gBFFcg7wBrMq2s3H-_sROjHKSuUVkBZ6SidMW=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy3TyhU6TdeVL2qZmdEtMcTh2R2Gr1AWvU6Kg_-OknzRDl29Hv4zTCg0CQqDHimibkTDh2tOhEvalB1d1YNjEbOUQOKtPImi5VwQi52KY_gBFFcg7wBrMq2s3H-_sROjHKSuUVkBZ6SidMW=w408-h306-k-no"
         },
         {
             "id": 46,
@@ -437,7 +437,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Amplo espaço.",
             "avaliacoes": "4,0 estrelas ",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEHRSkPQUWuG-wp8q6FwVT-g2KoT8QT4PY6Q&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEHRSkPQUWuG-wp8q6FwVT-g2KoT8QT4PY6Q&s"
         },
         {
             "id": 47,
@@ -448,7 +448,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Mesas externas.",
             "avaliacoes": "4,9 estrelas  ",
-            "imagem": "https://dia.portalodia.com/media/editor/whatsapp-image-2021-07-07-at-170155-1-11625734129.jpg",
+            "imagem": "https://dia.portalodia.com/media/editor/whatsapp-image-2021-07-07-at-170155-1-11625734129.jpg"
         },
         {
             "id": 48,
@@ -459,8 +459,8 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Lindo pôr do sol",
             "avaliacoes": "4,8 estrelas ",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUY2EnL6d4u3Bs1dFeouzvph5vA4swm9ojJg&s",
-        },
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUY2EnL6d4u3Bs1dFeouzvph5vA4swm9ojJg&s"
+        }
     ],
     "igrejas": [
         {
@@ -472,7 +472,7 @@ CATEGORIAS = {
             "telefone": " (86) 99591-7806",
             "opcoes_servico": "Santa missa todos os dias às 19h00. Domingo às 06h,08h,17h e 19h. ",
             "avaliacoes": "4,8 estrelas ",
-            "imagem": "https://assets.ofertorio.com/90/a36fa2cf1f6132cae92a5a16aa76801f.png",
+            "imagem": "https://assets.ofertorio.com/90/a36fa2cf1f6132cae92a5a16aa76801f.png"
         },
         {
             "id": 50,
@@ -483,7 +483,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Aberta terça às 19h.",
             "avaliacoes": "4,7 estrelas  ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyfDnlZ56Lj2NBA9qZGLkEcLK489WRn5eA_uQqO1Uin3-dMhbQjeDqW0tmv_hVtw2s7w70B5PAAGbgaDLtdW_mRaneoLMdPyhQh6XnTqc4bXl4Uu7Q5K__0yV_TWbiqOmuCw9ZBjA=w426-h240-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyfDnlZ56Lj2NBA9qZGLkEcLK489WRn5eA_uQqO1Uin3-dMhbQjeDqW0tmv_hVtw2s7w70B5PAAGbgaDLtdW_mRaneoLMdPyhQh6XnTqc4bXl4Uu7Q5K__0yV_TWbiqOmuCw9ZBjA=w426-h240-k-no"
         },
         {
             "id": 51,
@@ -494,7 +494,7 @@ CATEGORIAS = {
             "telefone": " Celebração da palavras aos domingos 19h",
             "opcoes_servico": "Lindo pôr do sol",
             "avaliacoes": "5,0 estrelas  ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyW2VksHhFQrABFh9x4Bl5F6xjVJmXFC-BKMksatNngowPJZUvTrNXI7eK19Tay12aejzepW5SVi9flhCM3vQ6dD_XGt1ZKZtaZ7XMsoUvC1QYaO8h7SJvHUMIWy1wrwOjJKuo0=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyW2VksHhFQrABFh9x4Bl5F6xjVJmXFC-BKMksatNngowPJZUvTrNXI7eK19Tay12aejzepW5SVi9flhCM3vQ6dD_XGt1ZKZtaZ7XMsoUvC1QYaO8h7SJvHUMIWy1wrwOjJKuo0=w408-h306-k-no"
         },
         {
             "id": 52,
@@ -505,7 +505,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Aberto sexta às 19h.",
             "avaliacoes": "4,6 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipMpBagddwh79ZcFeBk7E40G5vFdGVI4e82YCt-g=w408-h408-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipMpBagddwh79ZcFeBk7E40G5vFdGVI4e82YCt-g=w408-h408-k-no"
         },
         {
             "id": 53,
@@ -516,7 +516,7 @@ CATEGORIAS = {
             "telefone": " (86) 98905-5361",
             "opcoes_servico": "Santa missa aos domingos 7h e 17h.",
             "avaliacoes": "4,8 estrelas ",
-            "imagem": "https://i.pinimg.com/736x/a5/c6/f0/a5c6f0d831335825410508a5f9b813f3.jpg",
+            "imagem": "https://i.pinimg.com/736x/a5/c6/f0/a5c6f0d831335825410508a5f9b813f3.jpg"
         },
         {
             "id": 54,
@@ -527,7 +527,7 @@ CATEGORIAS = {
             "telefone": " (86) 99933-3600",
             "opcoes_servico": "Amplo espaço para cultos.",
             "avaliacoes": "5,0 estrelas  ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwi3CUEn-SRaQ1e216OF6ixBi7um2ozbPWRp7XZZlxq9m20IMGRgG83n1buE0Ba9-Fp7ioLtEwTmL4M5XzfIc0VqaDowNGwv11jEOllWpGtSpMFWB6A3Cg35D9yhqt7sz-Ix0t5=w520-h240-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwi3CUEn-SRaQ1e216OF6ixBi7um2ozbPWRp7XZZlxq9m20IMGRgG83n1buE0Ba9-Fp7ioLtEwTmL4M5XzfIc0VqaDowNGwv11jEOllWpGtSpMFWB6A3Cg35D9yhqt7sz-Ix0t5=w520-h240-k-no"
         },
         {
             "id": 55,
@@ -538,7 +538,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Amplo espaço no pátio. Igreja climatizada.",
             "avaliacoes": "4,7 estrelas ",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7Wlf7GKgtvjT2z1iYBHXYf4nJlhWAUGD9GQ&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7Wlf7GKgtvjT2z1iYBHXYf4nJlhWAUGD9GQ&s"
         },
         {
             "id": 56,
@@ -549,8 +549,8 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Pluralidade de pessoas.",
             "avaliacoes": "4,3 estrelas  ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzRIcjhkjXEI_uidhmzhow8S693Z3st_Xv4NNb20dnx03qYe1Vg3z_5Np7I-RL2rGSj3KvHagjZfcup2LMj2Ht0udDw77lq3Z2n6n5x8d9EJDFTQemC3METOzavEtuD92otNK9213IADaM=w408-h306-k-no",
-        },
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzRIcjhkjXEI_uidhmzhow8S693Z3st_Xv4NNb20dnx03qYe1Vg3z_5Np7I-RL2rGSj3KvHagjZfcup2LMj2Ht0udDw77lq3Z2n6n5x8d9EJDFTQemC3METOzavEtuD92otNK9213IADaM=w408-h306-k-no"
+        }
     ],
     "esportes": [
         {
@@ -562,7 +562,7 @@ CATEGORIAS = {
             "telefone": "(86) 99806-8159",
             "opcoes_servico": "Espaço amplo com quadras de areia.",
             "avaliacoes": "4,9 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipMEQ0ONb0558Jn_fs_0fX-F1u6yc1-QfhYxka5l=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipMEQ0ONb0558Jn_fs_0fX-F1u6yc1-QfhYxka5l=w408-h306-k-no"
         },
         {
             "id": 58,
@@ -573,7 +573,7 @@ CATEGORIAS = {
             "telefone": " (86) 99802-7313 ",
             "opcoes_servico": "Opções de lanches no local. ",
             "avaliacoes": "4,7 estrelas  ",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUJSOFbjrbttdZ5tKf5FgtEUZ98fZMkvtPaA&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUJSOFbjrbttdZ5tKf5FgtEUZ98fZMkvtPaA&s"
         },
         {
             "id": 60,
@@ -584,7 +584,7 @@ CATEGORIAS = {
             "telefone": " (11) 3322-0050",
             "opcoes_servico": "Escolinha de esportes.",
             "avaliacoes": "4,1 estrelas",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcfaXEbtF0MuFGIWWVYgpErp_0jcgMvtt2lg&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcfaXEbtF0MuFGIWWVYgpErp_0jcgMvtt2lg&s"
         },
         {
             "id": 61,
@@ -595,7 +595,7 @@ CATEGORIAS = {
             "telefone": " (86) 99957-9645",
             "opcoes_servico": "Treinamento especializado para crianças e jovens.",
             "avaliacoes": "5,0 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipO2qfGiItDFLgV2iJx6LKKuDB2ofjS4YpsqR4zt=w408-h725-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipO2qfGiItDFLgV2iJx6LKKuDB2ofjS4YpsqR4zt=w408-h725-k-no"
         },
         {
             "id": 62,
@@ -606,7 +606,7 @@ CATEGORIAS = {
             "telefone": "  (86) 99917-5267",
             "opcoes_servico": "Espaço amplo com quadras de areia.",
             "avaliacoes": "4,8 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipNJd48n9xFAtn-4P6GFF0TqqoWQxLNCcMPHpDQB=w408-h391-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipNJd48n9xFAtn-4P6GFF0TqqoWQxLNCcMPHpDQB=w408-h391-k-no"
         },
         {
             "id": 63,
@@ -617,7 +617,7 @@ CATEGORIAS = {
             "telefone": " (86) 99968-3553",
             "opcoes_servico": "Piscina, quadras esportivas e área de lazer.",
             "avaliacoes": "4,5 estrelas ",
-            "imagem": "https://storage.alboom.ninja/sites/1743/albuns/62148/dji_0018.jpg?1477924851",
+            "imagem": "https://storage.alboom.ninja/sites/1743/albuns/62148/dji_0018.jpg?1477924851"
         },
         {
             "id": 64,
@@ -628,8 +628,8 @@ CATEGORIAS = {
             "telefone": "(86) 99544-8556",
             "opcoes_servico": "Espaço para eventos esportivos.",
             "avaliacoes": "3,8 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxOHxasvLkylRAgk5V2owoG5WcnFWRkt2XORVJGmwJmWXfUcBb84LN7pYcGQwNdTkjjFkk7yVbVOsnT2-xVMo7tdWMw-Stkj125nKYecbasBhwya7DINxa5nqGqMj64DvWfbAc=w408-h307-k-no",
-        },
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxOHxasvLkylRAgk5V2owoG5WcnFWRkt2XORVJGmwJmWXfUcBb84LN7pYcGQwNdTkjjFkk7yVbVOsnT2-xVMo7tdWMw-Stkj125nKYecbasBhwya7DINxa5nqGqMj64DvWfbAc=w408-h307-k-no"
+        }
     ],
     "banhos": [
         {
@@ -641,7 +641,7 @@ CATEGORIAS = {
             "telefone": "(86) 98809-1639",
             "opcoes_servico": "Mesas Externas . ótimos coquetéis",
             "avaliacoes": " 4,5 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipOjvVivii1lqG5nMRwrz6vDAok5k7czjIMKom8U=w426-h240-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipOjvVivii1lqG5nMRwrz6vDAok5k7czjIMKom8U=w426-h240-k-no"
         },
         {
             "id": 66,
@@ -652,7 +652,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Piscina e cardápio variado.",
             "avaliacoes": "4,4 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwmd_uq9p_atLUb25gWf-cQmtVCPSZqax7ZXqBgN8WGEQYPWSdg0U5EE7yNaQFclwaxDKCVrMrpvSKNeB7wtyMRbYpsGkyVGqamriw5OWho9HTAXUSb2FneQsLoDMsD9A1Yo9NY=w426-h240-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwmd_uq9p_atLUb25gWf-cQmtVCPSZqax7ZXqBgN8WGEQYPWSdg0U5EE7yNaQFclwaxDKCVrMrpvSKNeB7wtyMRbYpsGkyVGqamriw5OWho9HTAXUSb2FneQsLoDMsD9A1Yo9NY=w426-h240-k-no"
         },
         {
             "id": 67,
@@ -663,7 +663,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Lugar tranquilo para relaxar.",
             "avaliacoes": "4,6 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9q7ZvFvftAPx30DJkRtNnoxxsI3PbhHp_8BRqJQQ_ZYCGdcluYb7FzHM09unfP1COykQkLveCXjLJXarAVR61IbkHo_KHfLL-oCKSFYLuD2NlUMynwSuK7slZl-qBPetc9fS1NQ=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSy9q7ZvFvftAPx30DJkRtNnoxxsI3PbhHp_8BRqJQQ_ZYCGdcluYb7FzHM09unfP1COykQkLveCXjLJXarAVR61IbkHo_KHfLL-oCKSFYLuD2NlUMynwSuK7slZl-qBPetc9fS1NQ=w408-h306-k-no"
         },
         {
             "id": 68,
@@ -674,7 +674,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Lindo pôr do sol . Ótimo para passeios em família.",
             "avaliacoes": "4,9 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz89YQ3BFr4JMsnInDjo_r7-tfkm5gdB85-TbR0jArO3Qj9Ftpd_aL0vhJqQNZ4naixEhxGy3SSg5qTMXzSexYXESJXptoDqsfc-dx5Np8Mb2Cs-7CeZP1jx4ZhXpurmuARgWpd=w426-h240-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSz89YQ3BFr4JMsnInDjo_r7-tfkm5gdB85-TbR0jArO3Qj9Ftpd_aL0vhJqQNZ4naixEhxGy3SSg5qTMXzSexYXESJXptoDqsfc-dx5Np8Mb2Cs-7CeZP1jx4ZhXpurmuARgWpd=w426-h240-k-no"
         },
         {
             "id": 69,
@@ -685,7 +685,7 @@ CATEGORIAS = {
             "telefone": " (86) 99951-4778",
             "opcoes_servico": "Piscinas, toboáguas e área de lazer.",
             "avaliacoes": "4,5 estrelas",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipPbG6BP-s2BH3YWJgJfYyyXdMCJNFjZ0SK1O3s-=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipPbG6BP-s2BH3YWJgJfYyyXdMCJNFjZ0SK1O3s-=w408-h306-k-no"
         },
         {
             "id": 70,
@@ -696,7 +696,7 @@ CATEGORIAS = {
             "telefone": "  (86) 99905-8378",
             "opcoes_servico": " Mesas externas ",
             "avaliacoes": "4,5 estrelas ",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS_K-9glwb-DTU4WK41I4X8Tr50R0iXQWUsw&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS_K-9glwb-DTU4WK41I4X8Tr50R0iXQWUsw&s"
         },
         {
             "id": 71,
@@ -707,7 +707,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Local limpo e tranquilo para relaxar.",
             "avaliacoes": "4,8 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwsTdalyCSNY1YehAuXX0QCgnrrzL4BT5AMbHfH8MenED8TJg9Zf2RH9ZE1zXfUR-E1raO9FtiVzRYaTRnDuEjzMpESW7xx7LB9ZuSYv9bH4DEYLK7uhCteBYmhyhj_wvTPuhKezg=w408-h725-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwsTdalyCSNY1YehAuXX0QCgnrrzL4BT5AMbHfH8MenED8TJg9Zf2RH9ZE1zXfUR-E1raO9FtiVzRYaTRnDuEjzMpESW7xx7LB9ZuSYv9bH4DEYLK7uhCteBYmhyhj_wvTPuhKezg=w408-h725-k-no"
         },
         {
             "id": 72,
@@ -718,8 +718,8 @@ CATEGORIAS = {
             "telefone": " (86) 99949-9181",
             "opcoes_servico": "Piscina e área de convivência.",
             "avaliacoes": " 4,4 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxXimNGK-JPKPBDitBAVpiyfOcdZ37AIKHBB452paJXg9oqWuplC94_nD0F1DHIsmtwKu_r1g4Qwz8VO10D0tscrLQEb0SMsdveOqSyFpRbPjZg8oGNd4mglI8w3cVjqzdy55nW=w425-h240-k-no",
-        },
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxXimNGK-JPKPBDitBAVpiyfOcdZ37AIKHBB452paJXg9oqWuplC94_nD0F1DHIsmtwKu_r1g4Qwz8VO10D0tscrLQEb0SMsdveOqSyFpRbPjZg8oGNd4mglI8w3cVjqzdy55nW=w425-h240-k-no"
+        }
     ],
     "academia": [
         {
@@ -731,7 +731,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Opções variadas de aparelhos.",
             "avaliacoes": " 5,0 estrelas  ",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4k6cwo0GXt0dA8Ou7QZdN8WU8UUMuA9I8PA&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4k6cwo0GXt0dA8Ou7QZdN8WU8UUMuA9I8PA&s"
         },
         {
             "id": 74,
@@ -742,7 +742,7 @@ CATEGORIAS = {
             "telefone": " (86) 99425-9205",
             "opcoes_servico": "Preço acessível . Variedade de aparelhos.",
             "avaliacoes": " 4,7 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzKNsQFGo0usHt2I5gXK2wVPxbo0t789gve4BiefNE75Q4n4eyEfyckT0_-ywJFkqOaQZxQ5CEYln0x4XsxP_VrQJNopx9yIKe_X7222Vu4uWZaM2k80XQlpKy5Rjrac5NVHsy9UQ=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzKNsQFGo0usHt2I5gXK2wVPxbo0t789gve4BiefNE75Q4n4eyEfyckT0_-ywJFkqOaQZxQ5CEYln0x4XsxP_VrQJNopx9yIKe_X7222Vu4uWZaM2k80XQlpKy5Rjrac5NVHsy9UQ=w408-h306-k-no"
         },
         {
             "id": 75,
@@ -753,7 +753,7 @@ CATEGORIAS = {
             "telefone": " (86) 99951-5009",
             "opcoes_servico": "Coach preparado",
             "avaliacoes": " 5,0 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipP6BMc57EuWOAy5uehY5GxzpTiFN-BsLv-yofzi=w426-h240-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipP6BMc57EuWOAy5uehY5GxzpTiFN-BsLv-yofzi=w426-h240-k-no"
         },
         {
             "id": 76,
@@ -764,7 +764,7 @@ CATEGORIAS = {
             "telefone": "(86) 98824-7545",
             "opcoes_servico": "Lindo pôr do sol",
             "avaliacoes": "4,5 estrelas  ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwg6BTKK5c48nyBUUGdiNj0-UMvlUhf2hG10Fo5ojC8B5JaxydfHWi4BGLBrihr17KZNI7xonGRFEO-w0A8zft6KSyy202d30yytZC2WOu4kgAHUHerXe2NcUVyh90hJjSrjo1K=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwg6BTKK5c48nyBUUGdiNj0-UMvlUhf2hG10Fo5ojC8B5JaxydfHWi4BGLBrihr17KZNI7xonGRFEO-w0A8zft6KSyy202d30yytZC2WOu4kgAHUHerXe2NcUVyh90hJjSrjo1K=w408-h306-k-no"
         },
         {
             "id": 77,
@@ -775,7 +775,7 @@ CATEGORIAS = {
             "telefone": "(86) 99941-9380",
             "opcoes_servico": "Bom local de acesso",
             "avaliacoes": "4,8 estrelas ",
-            "imagem": "https://www.google.com.br/maps/place/Fit+Lion+Accademia/@-4.2713826,-41.7784792,3a,75y,247.99h,90t/data=!3m5!1e1!3m3!1sSDhoJw-IYqlCcLn2Bzh5Bw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DSDhoJw-IYqlCcLn2Bzh5Bw%26yaw%3D247.99184!4m7!3m6!1s0x7930763043b6901:0x4d06b332e03a2779!8m2!3d-4.2714397!4d-41.7786209!10e5!16s%2Fg%2F11fj2xz4mj?hl=pt-BR&entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA3MUgBUAM%3D#",
+            "imagem": "https://www.google.com.br/maps/place/Fit+Lion+Accademia/@-4.2713826,-41.7784792,3a,75y,247.99h,90t/data=!3m5!1e1!3m3!1sSDhoJw-IYqlCcLn2Bzh5Bw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DSDhoJw-IYqlCcLn2Bzh5Bw%26yaw%3D247.99184!4m7!3m6!1s0x7930763043b6901:0x4d06b332e03a2779!8m2!3d-4.2714397!4d-41.7786209!10e5!16s%2Fg%2F11fj2xz4mj?hl=pt-BR&entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA3MUgBUAM%3D#"
         },
         {
             "id": 78,
@@ -786,7 +786,7 @@ CATEGORIAS = {
             "telefone": " --------",
             "opcoes_servico": "Boa localização.",
             "avaliacoes": "4,7 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSziaCde8kOJxN9mo2oamneWFXaVI6715thFh0305mU0TfGFZFXK1A2dLBFz60okVGG1nfgLWk2_vbpppxyYq3Rx0CRrN9MDuzxoONUpkhqZiiKCyaT2Lqi1uxJ-3bCO5m5Z4UNp=w408-h544-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSziaCde8kOJxN9mo2oamneWFXaVI6715thFh0305mU0TfGFZFXK1A2dLBFz60okVGG1nfgLWk2_vbpppxyYq3Rx0CRrN9MDuzxoONUpkhqZiiKCyaT2Lqi1uxJ-3bCO5m5Z4UNp=w408-h544-k-no"
         },
         {
             "id": 79,
@@ -797,7 +797,7 @@ CATEGORIAS = {
             "telefone": " (86) 99913-6693",
             "opcoes_servico": "Lindo pôr do sol",
             "avaliacoes": " 4,7 estrelas ",
-            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCtKNWrPw_lt4SEIgDbgEWKktd2cXYpVYZkw&s",
+            "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCtKNWrPw_lt4SEIgDbgEWKktd2cXYpVYZkw&s"
         },
         {
             "id": 80,
@@ -808,8 +808,8 @@ CATEGORIAS = {
             "telefone": "(86) 99989-7789",
             "opcoes_servico": "Ampla variedade de aparelhos.",
             "avaliacoes": "4,7 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlBUnZ9wvyFeda1YsqlGEmxN7kQkR59jGmvctkZe7PhZ_CRYbyU-HDBgizZ67I4j-oysmy8Yi72r2mAMfGqqI40FDnlEmKA37XNsuI5Q7KW6AKXz9p8-H36hJcUgYy2cV6NTXTQg=w408-h306-k-no",
-        },
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxlBUnZ9wvyFeda1YsqlGEmxN7kQkR59jGmvctkZe7PhZ_CRYbyU-HDBgizZ67I4j-oysmy8Yi72r2mAMfGqqI40FDnlEmKA37XNsuI5Q7KW6AKXz9p8-H36hJcUgYy2cV6NTXTQg=w408-h306-k-no"
+        }
     ],
     "hospedagem": [
         {
@@ -821,7 +821,7 @@ CATEGORIAS = {
             "telefone": "(86) 99990-7802",
             "opcoes_servico": "Café da manhã incluso, Wi-Fi gratuito e estacionamento grátis.",
             "avaliacoes": "4,3 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipMHQtGA0sFSYqBafaYNzNMguUkT71b5t3ysrRk1=w426-h240-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipMHQtGA0sFSYqBafaYNzNMguUkT71b5t3ysrRk1=w426-h240-k-no"
         },
         {
             "id": 82,
@@ -832,7 +832,7 @@ CATEGORIAS = {
             "telefone": " (86) 99902-0800",
             "opcoes_servico": "Café da manhã incluso, Wi-Fi gratuito, ar-condicionado e estacionamento grátis.",
             "avaliacoes": " 3,9 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyh_gbiPM0p7bS6MuK557cvqtiiCSn-0nkXzBPIjHMjMpmcOArMhMjBvtj9ixTjvNEcqaqYUSIRLpc5WvL1m4fxPNWKbVSfQxmWtjGf9tFKVQQW6osbc6dqPZJQDFK-aAUIc8g=w408-h306-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyh_gbiPM0p7bS6MuK557cvqtiiCSn-0nkXzBPIjHMjMpmcOArMhMjBvtj9ixTjvNEcqaqYUSIRLpc5WvL1m4fxPNWKbVSfQxmWtjGf9tFKVQQW6osbc6dqPZJQDFK-aAUIc8g=w408-h306-k-no"
         },
         {
             "id": 83,
@@ -843,7 +843,7 @@ CATEGORIAS = {
             "telefone": "(86) 3276-1227",
             "opcoes_servico": "Café da manhã incluso, Wi-Fi gratuito, ar-condicionado e estacionamento grátis.",
             "avaliacoes": "3,9 estrelas  ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSygzbPizMO2FSEUAaEJoycyK6YVvM_pgXSxxH_XR0DmV1p25T_dtTd4vMi02s_PWZp5Rk04BrokFVStYXhVii4KxnJST46JEewFU2FtWAVIlhTzeSgLlZc762FpauThArddDNCx9A=w408-h544-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSygzbPizMO2FSEUAaEJoycyK6YVvM_pgXSxxH_XR0DmV1p25T_dtTd4vMi02s_PWZp5Rk04BrokFVStYXhVii4KxnJST46JEewFU2FtWAVIlhTzeSgLlZc762FpauThArddDNCx9A=w408-h544-k-no"
         },
         {
             "id": 84,
@@ -854,7 +854,7 @@ CATEGORIAS = {
             "telefone": " (86) 99912-8705",
             "opcoes_servico": "Local tranquilo e acolhedor.",
             "avaliacoes": "4,7 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipNVw1X20bgVUPDF-d_GERTrPzfgFDVFBvju-JV5=w426-h240-k-no",
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipNVw1X20bgVUPDF-d_GERTrPzfgFDVFBvju-JV5=w426-h240-k-no"
         },
         {
             "id": 85,
@@ -865,7 +865,7 @@ CATEGORIAS = {
             "telefone": " (86) 3276-2105",
             "opcoes_servico": "Centro da cidade.",
             "avaliacoes": " 3,1 estrelas  ",
-            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyHMFwWLRqPQxg0DN_bhGCt5I-M-TICn8urM8VC5U0wSXbWExFYuWJi1EWuPRpNYlMXaJPx6wAVzO5ippzOVDpOPnngItoBRCmXYREsrG7HuT9WVtEK30bmgCxGmJkEHJCpaUEG=w408-h544-k-no",
+            "imagem": "https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyHMFwWLRqPQxg0DN_bhGCt5I-M-TICn8urM8VC5U0wSXbWExFYuWJi1EWuPRpNYlMXaJPx6wAVzO5ippzOVDpOPnngItoBRCmXYREsrG7HuT9WVtEK30bmgCxGmJkEHJCpaUEG=w408-h544-k-no"
         },
         {
             "id": 86,
@@ -876,7 +876,7 @@ CATEGORIAS = {
             "telefone": "(86) 99910-5175",
             "opcoes_servico": "Facilidade de chegar a pontos turísticos.",
             "avaliacoes": "4,7 estrelas ",
-            "imagem": "https://lh3.googleusercontent.com/p/AF1QipNxVBsMQGz_C7IpriohTc28gfxFBSpPyRX0YVhR=w408-h271-k-no",
-        },
-    ],
+            "imagem": "https://lh3.googleusercontent.com/p/AF1QipNxVBsMQGz_C7IpriohTc28gfxFBSpPyRX0YVhR=w408-h271-k-no"
+        }
+    ]
 }

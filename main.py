@@ -1,30 +1,18 @@
-from flask import (
-    Flask,
-    render_template,
-    abort,
-    jsonify,
-    url_for,
-    session,
-    request,
-    json,
-    redirect,
-)
+from flask import Flask, render_template, abort, jsonify, url_for, session, request, json, redirect
 
-import firebase_admin
 from init_firebase import init
 from download_data import import_firestore
 
 app = Flask(__name__, template_folder="src/templates", static_folder="src/static")
 app.secret_key = "123"
 
-db = init()
-
 # ===================== DADOS =====================
-
+with open("exemplo.json", "r", encoding="utf-8") as f:
+    CATEGORIAS = json.load(f)
 
 # ===================== ROTAS =====================
 @app.route("/import-data")
-def index():
+def import_data():
     return import_firestore()
 
 
