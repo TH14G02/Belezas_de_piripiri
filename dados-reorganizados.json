@@ -1,0 +1,288 @@
+{
+    "cat_locations": [
+        {
+            "id": "academia",
+            "nome": "Academia",
+            "descricao": "Academias e centros de fitness"
+        },
+        {
+            "id": "banhos",
+            "nome": "Banhos",
+            "descricao": "Balneários e áreas de banho"
+        },
+        {
+            "id": "esportes",
+            "nome": "Esportes",
+            "descricao": "Arenas e espaços esportivos"
+        },
+        {
+            "id": "hamburgueria",
+            "nome": "Hamburgueria",
+            "descricao": "Hamburguerias e fast food"
+        },
+        {
+            "id": "hospedagem",
+            "nome": "Hospedagem",
+            "descricao": "Pousadas e hotéis"
+        },
+        {
+            "id": "igrejas",
+            "nome": "Igrejas",
+            "descricao": "Templos e espaços religiosos"
+        },
+        {
+            "id": "pizzaria",
+            "nome": "Pizzaria",
+            "descricao": "Pizzarias e esfiharías"
+        },
+        {
+            "id": "pracas",
+            "nome": "Praças",
+            "descricao": "Praças e espaços públicos"
+        },
+        {
+            "id": "restaurantes",
+            "nome": "Restaurantes",
+            "descricao": "Restaurantes e bares"
+        },
+        {
+            "id": "sorveteria",
+            "nome": "Sorveteria",
+            "descricao": "Sorveterias e açaiterias"
+        },
+        {
+            "id": "sushi",
+            "nome": "Sushi",
+            "descricao": "Restaurantes japoneses"
+        }
+    ],
+    "users": [
+        {
+            "id": "user_1",
+            "name": "Thiago Emanuel Cardozo Rodrigues",
+            "email": "te770760@gmail.com",
+            "password": "Adminlegal",
+            "online": true
+        },
+        {
+            "id": "user_2",
+            "name": "Hananda Islla Oliveira Silva",
+            "email": "hanandaisllaoliveirasilva@gmail.com",
+            "password": "Nanda1414",
+            "online": true
+        },
+        {
+            "id": "user_3",
+            "name": "Lourival Campelo da Silva Neto",
+            "email": "Lourivalneto555@gmail.com",
+            "password": "Neto10121314",
+            "online": true
+        },
+        {
+            "id": "user_4",
+            "name": "Maresa de Souza Nascimento",
+            "email": "maresanascimento.2008@gmail.com",
+            "password": "LHLIIMA.7212",
+            "online": true
+        },
+        {
+            "id": "user_5",
+            "name": "Maria Emanuele Carvalho de Araujo",
+            "email": "mariaemanuelecarvalhodearaujo@gmail.com",
+            "password": "Manu4321",
+            "online": true
+        },
+        {
+            "id": "user_6",
+            "name": "Rafaelle Araujo Sampaio",
+            "email": "rafa3344fg@gmail.com",
+            "password": "Rafa3434",
+            "online": true
+        },
+        {
+            "id": "user_7",
+            "name": "Raissa Nicole Nascimento",
+            "email": "raissansciment@gmail.com",
+            "password": "Capivara.",
+            "online": true
+        }
+    ],
+    "locations": [
+        {
+            "id": "loc_1",
+            "nome": "Academia Trend Fitness",
+            "descricao_curta": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "telefone": "",
+            "avaliacoes": "",
+            "opcoes_servico": "",
+            "endereco": {
+                "rua": "",
+                "mapa": ""
+            },
+            "category_ref": "academia",
+            "user_ref": "user_1"
+        },
+        {
+            "id": "loc_2",
+            "nome": "Balneário Águas Espraiadas",
+            "descricao_curta": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "telefone": "",
+            "avaliacoes": "",
+            "opcoes_servico": "",
+            "endereco": {
+                "rua": "",
+                "mapa": ""
+            },
+            "category_ref": "banhos",
+            "user_ref": "user_1"
+        },
+        {
+            "id": "loc_3",
+            "nome": "Arena Sportsbeach",
+            "descricao_curta": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "telefone": "",
+            "avaliacoes": "",
+            "opcoes_servico": "",
+            "endereco": {
+                "rua": "",
+                "mapa": ""
+            },
+            "category_ref": "esportes",
+            "user_ref": "user_1"
+        },
+        {
+            "id": "loc_4",
+            "nome": "Joker's Burger Piripiri",
+            "descricao_curta": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "telefone": "",
+            "avaliacoes": "",
+            "opcoes_servico": "",
+            "endereco": {
+                "rua": "",
+                "mapa": ""
+            },
+            "category_ref": "hamburgueria",
+            "user_ref": "user_1"
+        },
+        {
+            "id": "loc_5",
+            "nome": "Pousada Dallas",
+            "descricao_curta": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "telefone": "",
+            "avaliacoes": "",
+            "opcoes_servico": "",
+            "endereco": {
+                "rua": "",
+                "mapa": ""
+            },
+            "category_ref": "hospedagem",
+            "user_ref": "user_1"
+        },
+        {
+            "id": "loc_6",
+            "nome": "Paróquia Nossa Senhora Dos Remédios",
+            "descricao_curta": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "telefone": "",
+            "avaliacoes": "",
+            "opcoes_servico": "",
+            "endereco": {
+                "rua": "",
+                "mapa": ""
+            },
+            "category_ref": "igrejas",
+            "user_ref": "user_1"
+        },
+        {
+            "id": "loc_7",
+            "nome": "Pizzaria Mais Sabor - Piripiri",
+            "descricao_curta": "Se destaca pelo cardápio variado, que vai muito além das pizzas.",
+            "descricao_longa": "A Pizzaria Mais Sabor, localizada na Avenida Dr. Pádua Mendes, no Centro de Piripiri, se destaca pelo cardápio variado, que vai muito além das pizzas. Além dos sabores tradicionais e especiais, o local também oferece hambúrgueres e até churrasco. É uma ótima opção para quem busca uma refeição de qualidade com bom custo-benefício. Não à toa, a pizzaria possui avaliação de 4,7 estrelas no Google, resultado da satisfação de muitos clientes.",
+            "imagem": "https://img.restaurantguru.com/r8ff-Pizzaria-Mais-Sabor-1-e-2-design.jpg",
+            "telefone": "(86) 99987-3307",
+            "avaliacoes": "4,7 estrelas",
+            "opcoes_servico": "Brinquedos para crianças. · Entrega em domicílio · Aceita cartões de crédito",
+            "endereco": {
+                "rua": "Av. Dr. Pádua Mendes, 1238 - Centro, Piripiri - PI, 64260-000",
+                "mapa": "https://maps.app.goo.gl/jfQagQatp3ks9CAe6"
+            },
+            "category_ref": "pizzaria",
+            "user_ref": "user_1"
+        },
+        {
+            "id": "loc_8",
+            "nome": "Praça da Bandeira",
+            "descricao_curta": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "telefone": "",
+            "avaliacoes": "",
+            "opcoes_servico": "",
+            "endereco": {
+                "rua": "",
+                "mapa": ""
+            },
+            "category_ref": "pracas",
+            "user_ref": "user_1"
+        },
+        {
+            "id": "loc_9",
+            "nome": "Espaço Castanhola",
+            "descricao_curta": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "telefone": "",
+            "avaliacoes": "",
+            "opcoes_servico": "",
+            "endereco": {
+                "rua": "",
+                "mapa": ""
+            },
+            "category_ref": "restaurantes",
+            "user_ref": "user_1"
+        },
+        {
+            "id": "loc_10",
+            "nome": "Sorveteria Cremosa",
+            "descricao_curta": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "telefone": "",
+            "avaliacoes": "",
+            "opcoes_servico": "",
+            "endereco": {
+                "rua": "",
+                "mapa": ""
+            },
+            "category_ref": "sorveteria",
+            "user_ref": "user_1"
+        },
+        {
+            "id": "loc_11",
+            "nome": "KUROSHIRO Sushi Bar",
+            "descricao_curta": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "telefone": "",
+            "avaliacoes": "",
+            "opcoes_servico": "",
+            "endereco": {
+                "rua": "",
+                "mapa": ""
+            },
+            "category_ref": "sushi",
+            "user_ref": "user_1"
+        }
+    ]
+}

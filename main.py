@@ -1,7 +1,9 @@
 from flask import Flask, render_template, abort, jsonify, url_for, session, request, json, redirect
 
 from init_firebase import init
-from download_data import import_firestore
+from download_from_firestore import import_firestore
+from upload_to_firestore import upload_to_firestore
+
 
 app = Flask(__name__, template_folder="src/templates", static_folder="src/static")
 app.secret_key = "123"
@@ -14,6 +16,10 @@ with open("exemplo.json", "r", encoding="utf-8") as f:
 @app.route("/import-data")
 def import_data():
     return import_firestore()
+
+@app.route("/export-data")
+def export_data():
+    return upload_to_firestore()
 
 
 @app.route("/")

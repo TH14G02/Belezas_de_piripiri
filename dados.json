@@ -1,0 +1,216 @@
+{
+    "Academia": [
+        {
+            "id": "Academia Trend Fitness",
+            "nome": "Academia Trend Fitness"
+        }
+    ],
+    "Banhos": [
+        {
+            "nome": "Balneário Águas Espraiadas",
+            "descricao_longa": "",
+            "imagem": "",
+            "endereco": {
+                "mapa": "",
+                "rua": ""
+            },
+            "descricao_curta": "",
+            "telefone": "",
+            "id": "Balneário Águas Espraiadas",
+            "avaliacoes": "",
+            "opcoes_servico": ""
+        }
+    ],
+    "Esportes": [
+        {
+            "nome": "Arena Sportsbeach",
+            "descricao_longa": "",
+            "imagem": "",
+            "endereco": {
+                "mapa": "",
+                "rua": ""
+            },
+            "descricao_curta": "",
+            "telefone": "",
+            "id": "Arena Sportsbeach",
+            "avaliacoes": "",
+            "opcoes_servico": ""
+        }
+    ],
+    "Hamburgueria": [
+        {
+            "nome": "Joker’s Burger Piripiri",
+            "descricao_longa": "",
+            "imagem": "",
+            "endereco": {
+                "mapa": "",
+                "rua": ""
+            },
+            "descricao_curta": "",
+            "telefone": "",
+            "id": "Joker’s Burger Piripiri",
+            "avaliacoes": "",
+            "opcoes_servico": ""
+        }
+    ],
+    "Hospedagem": [
+        {
+            "id": "Pousada Dallas",
+            "nome": "Pousada Dallas"
+        }
+    ],
+    "Igrejas": [
+        {
+            "nome": "Paróquia Nossa Senhora Dos Remédios",
+            "descricao_longa": "",
+            "imagem": "",
+            "endereco": {
+                "mapa": "",
+                "rua": ""
+            },
+            "descricao_curta": "",
+            "telefone": "",
+            "id": "Paróquia Nossa Senhora Dos Remédios",
+            "avaliacoes": "",
+            "opcoes_servico": ""
+        }
+    ],
+    "Pizzaria": [
+        {
+            "nome": "Pizzaria Mais Sabor - Piripiri",
+            "descricao_longa": "A Pizzaria Mais Sabor, localizada na Avenida Dr. Pádua Mendes, no Centro de Piripiri, se destaca pelo cardápio variado, que vai muito além das pizzas. Além dos sabores tradicionais e especiais, o local também oferece hambúrgueres e até churrasco. É uma ótima opção para quem busca uma refeição de qualidade com bom custo-benefício. Não à toa, a pizzaria possui avaliação de 4,7 estrelas no Google, resultado da satisfação de muitos clientes.",
+            "imagem": "https://img.restaurantguru.com/r8ff-Pizzaria-Mais-Sabor-1-e-2-design.jpg",
+            "endereco": {
+                "mapa": "https://maps.app.goo.gl/jfQagQatp3ks9CAe6",
+                "rua": "Av. Dr. Pádua Mendes, 1238 - Centro, Piripiri - PI, 64260-000"
+            },
+            "descricao_curta": "Se destaca pelo cardápio variado, que vai muito além das pizzas.",
+            "telefone": "(86) 99987-3307",
+            "id": "Pizzaria Mais Sabor - Piripiri",
+            "avaliacoes": "4,7 estrelas",
+            "opcoes_servico": "Brinquedos para crianças. · Entrega em domicílio · Aceita cartões de crédito"
+        }
+    ],
+    "Praças": [
+        {
+            "nome": "Praça da Bandeira",
+            "descricao_longa": "",
+            "imagem": "",
+            "endereco": {
+                "mapa": "",
+                "rua": ""
+            },
+            "descricao_curta": "",
+            "telefone": "",
+            "id": "Praça da Bandeira",
+            "avaliacoes": "",
+            "opcoes_servico": ""
+        }
+    ],
+    "Restaurantes": [
+        {
+            "nome": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "endereco": {
+                "mapa": "",
+                "rua": ""
+            },
+            "descricao_curta": "",
+            "telefone": "",
+            "id": "Espaço Castanhola",
+            "avaliacoes": "",
+            "opcoes_servico": ""
+        }
+    ],
+    "Sorveteria": [
+        {
+            "nome": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "endereco": {
+                "mapa": "",
+                "rua": ""
+            },
+            "descricao_curta": "",
+            "telefone": "",
+            "id": "Sorveteria Cremosa",
+            "avaliacoes": "",
+            "opcoes_servico": ""
+        }
+    ],
+    "Sushi": [
+        {
+            "nome": "",
+            "descricao_longa": "",
+            "imagem": "",
+            "endereco": {
+                "mapa": "",
+                "rua": ""
+            },
+            "descricao_curta": "",
+            "telefone": "",
+            "id": "KUROSHIRO Sushi Bar",
+            "avaliacoes": "",
+            "opcoes_servico": ""
+        }
+    ],
+    "Users": [
+        {
+            "E-mail": "hanandaisllaoliveirasilva@gmail.com",
+            "Online": true,
+            "ID": 2,
+            "Name": "Hananda Islla Oliveira Silva",
+            "Password": "Nanda1414",
+            "id": "Hananda Islla Oliveira Silva"
+        },
+        {
+            "E-mail": "Lourivalneto555@gmail.com",
+            "Online": true,
+            "ID": 3,
+            "Name": "Lourival Campelo da Silva Neto",
+            "Password": "Neto10121314",
+            "id": "Lourival Campelo da Silva Neto"
+        },
+        {
+            "E-mail": "maresanascimento.2008@gmail.com",
+            "Online": true,
+            "ID": 4,
+            "Name": "Maresa de Souza Nascimento",
+            "Password": "LHLIIMA.7212",
+            "id": "Maresa de Souza Nascimento"
+        },
+        {
+            "E-mail": "mariaemanuelecarvalhodearaujo@gmail.com",
+            "Online": true,
+            "ID": 5,
+            "Name": "Maria Emanuele Carvalho de Araujo",
+            "Password": "Manu4321",
+            "id": "Maria Emanuele Carvalho de Araujo"
+        },
+        {
+            "E-mail": "rafa3344fg@gmail.com",
+            "Online": true,
+            "ID": 6,
+            "Name": "Rafaelle Araujo Sampaio",
+            "Password": "Rafa3434",
+            "id": "Rafaelle Araujo Sampaio"
+        },
+        {
+            "E-mail": "raissansciment@gmail.com",
+            "Online": true,
+            "ID": 7,
+            "Name": "Raissa Nicole Nascimento",
+            "Password": "Capivara.",
+            "id": "Raissa Nicole Nascimento"
+        },
+        {
+            "E-mail": "te770760@gmail.com",
+            "Online": true,
+            "ID": 1,
+            "Name": "Thiago Emanuel Cardozo Rodrigues",
+            "Password": "Adminlegal",
+            "id": "Thiago Emanuel Cardozo Rodrigues"
+        }
+    ]
+}
