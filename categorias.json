@@ -1,0 +1,46 @@
+[
+    {
+        "id": 11,
+        "ID": "academia"
+    },
+    {
+        "id": 10,
+        "ID": "banho"
+    },
+    {
+        "id": 9,
+        "ID": "esporte"
+    },
+    {
+        "id": 8,
+        "ID": "hamburgueria"
+    },
+    {
+        "id": 7,
+        "ID": "hospedagem"
+    },
+    {
+        "id": 6,
+        "ID": "igraja"
+    },
+    {
+        "id": 1,
+        "ID": "pizzaria"
+    },
+    {
+        "id": 5,
+        "ID": "praça"
+    },
+    {
+        "id": 4,
+        "ID": "restaurante"
+    },
+    {
+        "id": 3,
+        "ID": "sorveteria"
+    },
+    {
+        "id": 2,
+        "ID": "sushi"
+    }
+]

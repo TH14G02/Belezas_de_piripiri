@@ -7,13 +7,25 @@ db = init()
 
 def import_firestore():
     users_stream = db.collection("Users")
-    doc_ref = users_stream.stream()
+    categories_stream = db.collection("categorias")
 
-    resultado = []
-    for doc in doc_ref:
+    users_ref = users_stream.stream()
+    categories_ref = categories_stream.stream()
+
+    resultado_usuarios = []
+    resultado_categorias = []
+    for doc in users_ref:
         data = doc.to_dict()
         data["ID"] = doc.id
-        resultado.append(data)
+        resultado_usuarios.append(data)
 
-    with open("dos.json", "w", encoding="utf-8") as arquivo:
-        json.dump(resultado, arquivo, indent=4, ensure_ascii=False)
+    for doc in categories_ref:
+        data = doc.to_dict()
+        data["ID"] = doc.id
+        resultado_categorias.append(data)
+
+    with open("usuarios.json", "w", encoding="utf-8") as arquivo:
+        json.dump(resultado_usuarios, arquivo, indent=4, ensure_ascii=False)
+
+    with open("categorias.json", "w", encoding="utf-8") as arquivo:
+        json.dump(resultado_categorias, arquivo, indent=4, ensure_ascii=False)
